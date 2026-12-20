@@ -15,7 +15,9 @@
  
  ㅤㅤㅤ $\color{#C47588}\textsf{u use Ᏺe/Ꮏһᥱᥡ ꪮn ꪑꫀ ་   ͝𓏼 ۪۫۫   }$
 
-ㅤㅤ  $\color{#CF8294}\textsf{꒰    ͜͡海  ݁ I'ꪑ ѵꫀɾꪗ nỉᨶꫀ ԃꪮɳ'ƚ Ⴆe ʂhყ ᡶꪮ ỉɳᡶꫀɾꪖƈƚ ᥕі𝗍ҽ ოҽ !! }$
+ㅤㅤ $\color{#CF8294}\textsf{꒰    ͜͡海  ݁ I'ꪑ ѵꫀɾꪗ nỉᨶꫀ ԃꪮɳ'ƚ }$
+
+ㅤㅤㅤㅤ $\color{#CF8294}\textsf{ Ⴆe ʂhყ ᡶꪮ ỉɳᡶꫀɾꪖƈƚ ᥕі𝗍ҽ ოҽ !! }$
 
  $\color{#CF8294}\textsf{ 𓏼 ᩰ ᩙᣟ݂ 𓈒  ᨶ+ԋ αrᥱ ᠻɾꫀꫀᥣꪗ! I'ო Եꪮuᨶh ᨶօოᠻꪮrԵ }$ <img width="20" alt="29227" src="https://github.com/user-attachments/assets/c57d42f8-fa48-4370-bc92-1f348bd169f7" /> $\color{#CF8294}\textsf{人°𓏼。 }$
 
