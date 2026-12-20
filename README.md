@@ -2,7 +2,7 @@
 ㅤㅤㅤㅤ
 
 ㅤㅤㅤㅤ
- ㅤㅤㅤㅤ<a href="https://github.com/coinsflips" 1st MAIN </a>
+ ㅤㅤㅤㅤ<a href="https://github.com/coinsflips"> 1st MAIN </a>
  
  ㅤㅤㅤㅤ ㅤㅤㅤ![](https://komarev.com/ghpvc/?username=gamblersi&color=D17E91&label=shots)
  
