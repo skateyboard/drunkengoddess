@@ -12,7 +12,7 @@
 
 ㅤㅤ  $\color{#DB3E71}\textsf{I'm very nice don't be shy to interact with me :-) }$
 
- ㅤ $\color{#5B5159}\textsf{c+h are freely! I'm touching comfort i don't mind anyone }$
+ ㅤ $\color{#ECD8E1}\textsf{c+h are freely! I'm touching comfort i don't mind anyone }$
 
 ㅤㅤㅤㅤ  <a href="https://jackpot.atabook.org/" target="_blank">
    <img src="https://github.com/user-attachments/assets/2244fece-fcfa-4630-b54f-126c8a8c53fb" alt="pukey" width="17%"/>
