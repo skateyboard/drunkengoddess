@@ -4,13 +4,13 @@
 ㅤㅤㅤㅤ
 
  
- ㅤㅤㅤㅤ ㅤㅤㅤㅤㅤㅤㅤㅤ![](https://komarev.com/ghpvc/?username=gamblersi&color=D17E91&label=shots)
+ ㅤㅤㅤㅤ ㅤㅤㅤ![](https://komarev.com/ghpvc/?username=gamblersi&color=D17E91&label=shots)
  
- ㅤㅤㅤㅤ  text text text text
+ ㅤㅤㅤ text text text text
  
- ㅤㅤㅤㅤ ㅤㅤㅤㅤ text text text text 
+ ㅤㅤㅤㅤ  text text text text 
 
-ㅤㅤ ㅤ text text text text
+ㅤㅤ  text text text text
  ㅤ text text, text text
 
 ㅤㅤㅤㅤ  <a href="https://jackpot.atabook.org/" target="_blank">
@@ -26,4 +26,4 @@
 ㅤㅤ ㅤ text text text text
  ㅤ text text, text text
  
-<img width="420" alt="29224" src="https://file.garden/avWspLLJIk-9qGcj/29198-transparent-ezgif.com-crop.gif" />
+<img width="300" alt="29224" src="https://file.garden/avWspLLJIk-9qGcj/29198-transparent-ezgif.com-crop.gif" />
