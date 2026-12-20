@@ -34,8 +34,6 @@
 
  
 
-ㅤㅤ<img width="20" alt="29228" src="https://github.com/user-attachments/assets/2f2488aa-9d42-4705-a2f9-e84a5a83a5d0" />
-  $\color{#797979}\textsf{Ი˚ִִ𓈒 ʚ  I'm ᡶαƙҽɳ ♡ I lꪮve ოy ճմɳɳy ﹒   ૮ ․ ․ ྀིྀི ა }$
+
  
- 
-<img width="300" alt="29224" src="https://file.garden/avWspLLJIk-9qGcj/29198-transparent-ezgif.com-crop.gif" />
+<img align="right" width="300" alt="29224" src="https://file.garden/avWspLLJIk-9qGcj/29198-transparent-ezgif.com-crop.gif" />
