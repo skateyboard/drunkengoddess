@@ -24,7 +24,7 @@
 
 ㅤㅤㅤㅤ  <a href="https://jackpot.atabook.org/" target="_blank">
    <img src="https://github.com/user-attachments/assets/2244fece-fcfa-4630-b54f-126c8a8c53fb" alt="pukey" width="17%"/>
-</a> ㅤ ㅤ ㅤㅤ<a href="https://fluffle.cc/casinoroyale" target="_blank">
+</a> ㅤ ㅤ ㅤㅤ<a href="https://fluffle.cc/casinosroyale" target="_blank">
 <img src="https://github.com/user-attachments/assets/5939c5c5-ed84-432f-ae2a-25043279d4a3"  alt="goddess" width="10%"/>
 </a>
  
