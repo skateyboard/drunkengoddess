@@ -1,4 +1,4 @@
- <img align="left" width="360" alt="me" src="https://github.com/user-attachments/assets/74e1c027-766d-4574-a001-c9d2f72e9fb9#right" />
+ <img align="left" width="370" alt="me" src="https://github.com/user-attachments/assets/74e1c027-766d-4574-a001-c9d2f72e9fb9#right" />
 ㅤㅤㅤㅤ
 
 ㅤㅤㅤㅤ
@@ -6,10 +6,14 @@
  
  ㅤㅤㅤㅤ ㅤㅤㅤ![](https://komarev.com/ghpvc/?username=gamblersi&color=D17E91&label=shots)
  
- ㅤㅤㅤ $\color{#C47588}\textsf{  𓏽ִ ݄    ྀ̣̣̥۫  ᦋɾꫀꫀᡶíղցs! ' ᨶαll ოe cհαղcҽ ꪮu sօմᥣҽ 𑄈ᣟ݂ㅤ}$
+ ㅤㅤㅤ $\color{#C47588}\textsf{  𓏽ִ ݄    ྀ̣̣̥۫  ᦋɾꫀꫀᡶíղցs! ' }$
+ 
+ㅤㅤㅤ $\color{#C47588}\textsf{ᨶαll ოe cհαղcҽ ꪮu sօմᥣҽ 𑄈ᣟ݂ㅤ}$
  
  ㅤㅤㅤㅤ <img width="20" alt="bow" src="https://github.com/user-attachments/assets/0d234332-9140-49ff-a736-40b0339eb45f" />ㅤ
- $\color{#C47588}\textsf{iო Trꪖɳsɱꪖʂᨶ! I ρɾҽᠻᥱɾ íf u use Ᏺe/Ꮏһᥱᥡ ꪮn ꪑꫀ ་   ͝𓏼 ۪۫۫   }$
+ $\color{#C47588}\textsf{iო Trꪖɳsɱꪖʂᨶ! I ρɾҽᠻᥱɾ íf }$
+ 
+ ㅤㅤㅤ $\color{#C47588}\textsf{u use Ᏺe/Ꮏһᥱᥡ ꪮn ꪑꫀ ་   ͝𓏼 ۪۫۫   }$
 
 ㅤㅤ  $\color{#CF8294}\textsf{꒰    ͜͡海  ݁ I'ꪑ ѵꫀɾꪗ nỉᨶꫀ ԃꪮɳ'ƚ Ⴆe ʂhყ ᡶꪮ ỉɳᡶꫀɾꪖƈƚ ᥕі𝗍ҽ ოҽ !! }$
 
