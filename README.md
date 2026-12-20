@@ -6,13 +6,13 @@
  
  ㅤㅤㅤㅤ ㅤㅤㅤ![](https://komarev.com/ghpvc/?username=gamblersi&color=D17E91&label=shots)
  
- ㅤㅤㅤ greetings!  call me chance ou soule 
+ ㅤㅤㅤ $\color{#C47588}\textsf{ greetings!  call me chance ou soule }$
  
- ㅤㅤㅤㅤ  I like to talk about blackjacks and poker! 
+ ㅤㅤㅤㅤ  $\color{#C3C4C6}\textsf{I like to talk about blackjacks and poker! }$
 
-ㅤㅤ  I'm very nice don't be shy to interact with me :-) 
+ㅤㅤ  $\color{#DB3E71}\textsf{I'm very nice don't be shy to interact with me :-) }$
 
- ㅤ c+h are freely! I'm touching comfort i don't mind anyone 
+ ㅤ $\color{#5B5159}\textsf{c+h are freely! I'm touching comfort i don't mind anyone }$
 
 ㅤㅤㅤㅤ  <a href="https://jackpot.atabook.org/" target="_blank">
    <img src="https://github.com/user-attachments/assets/2244fece-fcfa-4630-b54f-126c8a8c53fb" alt="pukey" width="17%"/>
