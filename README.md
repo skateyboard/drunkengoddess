@@ -36,12 +36,12 @@
  
  ㅤㅤㅤㅤ $\color{#939393}\textsf{ 2ɳd íოᥲgᥱ ỉక ᡶꪮ ƙnꪮᥕ ოꪮrꫀ ꪖbꪮꪊt ოҽ }$ <img width="20" alt="29229" src="https://github.com/user-attachments/assets/6643508e-9b0e-438b-9a56-d3e2e42eb4f3" /> $\color{#939393}\textsf{ 𝜗ᴗ‸ᴗ) 𓏼 }$
  
-<p align="right"> 
+<p align="center"> 
   
 
 <img width="300" alt="29224" src="https://file.garden/avWspLLJIk-9qGcj/29198-transparent-ezgif.com-crop.gif" />
 
-<p align="center"> 
+
 
   <a href="https://github.com/kittinan/spotify-github-profile">
     <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=3177ddkblmozlf6i35e2k4ues4ou&cover_image=true&theme=novatorem&show_offline=false&background_color=C47588&interchange=false&profanity=false&hide_remaster=false&bar_color=C47588&bar_color_cover=false">
