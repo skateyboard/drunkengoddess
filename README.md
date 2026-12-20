@@ -5,7 +5,11 @@
 ㅤㅤㅤㅤ
 
 ㅤㅤㅤㅤ
- ㅤㅤㅤㅤ<a href="https://github.com/coinsflips"> 1st MAIN </a>
+ ㅤㅤㅤㅤ
+  <a href="https://github.com/kittinan/spotify-github-profile">
+    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=3177ddkblmozlf6i35e2k4ues4ou&cover_image=true&theme=novatorem&show_offline=false&background_color=C47588&interchange=false&profanity=false&hide_remaster=false&bar_color=C47588&bar_color_cover=false">
+  </a>
+</p>
  
  ㅤㅤㅤㅤ ㅤㅤㅤ![](https://komarev.com/ghpvc/?username=gamblersi&color=D17E91&label=shots)
  
@@ -41,8 +45,4 @@
 <img width="300" alt="29224" src="https://file.garden/avWspLLJIk-9qGcj/29198-transparent-ezgif.com-crop.gif" />
 
 
-<p align="center">
-  <a href="https://github.com/kittinan/spotify-github-profile">
-    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=3177ddkblmozlf6i35e2k4ues4ou&cover_image=true&theme=novatorem&show_offline=false&background_color=C47588&interchange=false&profanity=false&hide_remaster=false&bar_color=C47588&bar_color_cover=false">
-  </a>
-</p>
+
