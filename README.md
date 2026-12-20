@@ -6,9 +6,9 @@
  
  ㅤㅤㅤㅤ ㅤㅤㅤ![](https://komarev.com/ghpvc/?username=gamblersi&color=D17E91&label=shots)
  
- ㅤㅤㅤ $\color{#C47588}\textsf{ greetings!  call me chance ou soule }$
+ ㅤㅤㅤ $\color{#C47588}\textsf{  𓏽ִ ݄    ྀ̣̣̥۫  greetings! ' call me chance ou soule 𑄈ᣟ݂ㅤ}$
  
- ㅤㅤㅤㅤ  $\color{#C3C4C6}\textsf{I like to talk about blackjacks and poker! }$
+ ㅤㅤㅤㅤ  $\color{#C47588}\textsf{I like to talk about blackjacks and poker! }$
 
 ㅤㅤ  $\color{#DB3E71}\textsf{I'm very nice don't be shy to interact with me :-) }$
 
@@ -20,11 +20,11 @@
 <img src="https://github.com/user-attachments/assets/5939c5c5-ed84-432f-ae2a-25043279d4a3"  alt="goddess" width="10%"/>
 </a>
  
- ㅤㅤㅤㅤ  click on the first image to sign my ata!
+ ㅤㅤㅤㅤ  $\color{#3A2B32}\textsf{click on the first image to sign my ata! }$
  
- ㅤㅤㅤㅤ ㅤㅤㅤㅤ 2nd image is to know more about me
+ ㅤㅤㅤㅤ ㅤㅤㅤㅤ$\color{#62575F}\textsf{ 2nd image is to know more about me }$
 
-ㅤㅤ ㅤ I'm taken ♡ I love my bunny 
+ㅤㅤ ㅤ $\color{#777777}\textsf{I'm taken ♡ I love my bunny }$
  
  
 <img width="300" alt="29224" src="https://file.garden/avWspLLJIk-9qGcj/29198-transparent-ezgif.com-crop.gif" />
